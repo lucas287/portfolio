@@ -31,3 +31,24 @@ footer{border-color:#262832}.foot strong{color:#e8e9ee}
 .language-toggle{flex:0 0 auto;margin-left:20px;padding:8px 13px;border:1px solid #63303a;border-radius:8px;background:#df263b16;color:#ff8d99;font:700 12px "Space Grotesk",sans-serif;letter-spacing:1px;cursor:pointer;transition:.2s}
 .language-toggle:hover{background:#df263b30;border-color:#ff5365;transform:translateY(-1px)}
 @media(max-width:700px){.language-toggle{margin-left:auto;margin-right:12px;padding:8px 11px}}
+
+
+/* Espaço Nety — portfolio-only static preview */
+.project-private{position:relative}
+.nety-preview{height:155px;margin:0 0 18px;overflow:hidden;border:1px solid #55303b;border-radius:10px;background:linear-gradient(145deg,#17131a,#0d0e13);color:#f8f4f6}
+.nety-preview-bar{height:30px;display:flex;align-items:center;gap:5px;padding:0 10px;border-bottom:1px solid #35232c;background:#151218}
+.nety-preview-bar>span{width:6px;height:6px;border-radius:50%;background:#e32636}
+.nety-preview-bar b{margin-left:8px;color:#f0c4ce;font:700 8px "Space Grotesk",sans-serif;letter-spacing:1.4px}
+.nety-preview-body{display:flex;height:calc(100% - 30px)}
+.nety-preview-side{width:25%;padding:15px 10px;border-right:1px solid #35232c;background:#100e13}
+.nety-preview-side i{display:block;height:5px;margin:0 0 12px;border-radius:5px;background:#6b3445}
+.nety-preview-side i:first-child{background:#e32636}
+.nety-preview-main{flex:1;padding:13px 14px}
+.nety-preview-main small{display:block;color:#d58a9c;font-size:7px;letter-spacing:1.3px}
+.nety-preview-main strong{display:block;margin:4px 0 12px;font:600 14px "Space Grotesk",sans-serif}
+.nety-preview-panels{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.nety-preview-panels span{padding:8px 4px;border:1px solid #49303a;border-radius:5px;background:#1d1720;color:#e7c6cf;text-align:center;font-size:6px;letter-spacing:.4px}
+.nety-preview-line{height:4px;width:90%;margin-top:10px;border-radius:4px;background:#4d303b}
+.nety-preview-line.short{width:55%;margin-top:6px;background:#32252e}
+.private-project-note{display:flex;align-items:flex-start;gap:8px;margin-top:20px;padding:11px 12px;border:1px solid #65303b;border-radius:8px;background:#e3263610;color:#ffc2ca;font-size:11px;line-height:1.5}
+.private-project-note span{flex:0 0 auto}
