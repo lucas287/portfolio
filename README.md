@@ -23,12 +23,13 @@ Gosto de transformar ideias em projetos práticos, explorar tecnologias e evolui
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Voinich Motors](https://github.com/lucas287/siteATUALIZADO2.0) | Aplicação web acadêmica para consulta e gerenciamento de veículos. | PHP · MySQL · HTML · CSS · JavaScript |
+
 | [COL — Controle Operacional Lógico](https://github.com/lucas287/COL-Front-master) | Sistema de gestão operacional com frontend e backend em desenvolvimento. | React · TypeScript · Node.js · Express |
 | [Vestra](https://vestra-roan.vercel.app) | Plataforma demonstrativa de pesquisa de mercado e apoio à decisão comercial. | React · TypeScript · Vite |
 
 ## Em desenvolvimento
 
+- **Voinich Motors** — aplicação web full-stack desenvolvida em equipe de cinco integrantes, com área do cliente para consulta de veículos e painel administrativo para estoque e cadastros. Implementa autenticação, permissões por perfil, proteção CSRF, consultas preparadas e validação de imagens. Funcionalidades administrativas testadas; revisão final de segurança e melhorias em andamento. [Repositório](https://github.com/lucas287/siteATUALIZADO2.0).
 - [UTRON](https://github.com/lucas287/UTRON) — assistente pessoal para Windows.
 - **NegriClips AI** — conceito de automação para edição e criação de cortes de vídeo.
 - **Vitrine Marketplace** — conceito de marketplace para conectar comerciantes e consumidores locais.
