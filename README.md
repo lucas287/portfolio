@@ -7,8 +7,7 @@
 
 <p align="center">
   <a href="https://portfolio-lucas287.vercel.app">Portfólio</a> ·
-  <a href="https://github.com/lucas287">GitHub</a> ·
-  <a href="https://vestra-roan.vercel.app">Vestra</a>
+  <a href="https://github.com/lucas287">GitHub</a>
 </p>
 
 ---
@@ -24,11 +23,11 @@ Gosto de transformar ideias em projetos práticos, explorar tecnologias e evolui
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 
-| [COL — Controle Operacional Lógico](https://github.com/lucas287/COL-Front-master) | Sistema de gestão operacional com frontend e backend em desenvolvimento. | React · TypeScript · Node.js · Express |
-| [Vestra](https://vestra-roan.vercel.app) | Plataforma demonstrativa de pesquisa de mercado e apoio à decisão comercial. | React · TypeScript · Vite |
+| [COL — Controle Operacional Lógico](https://github.com/lucas287/COL-Front-master) | Projeto de Bruno Coral, com minha colaboração no desenvolvimento. A autoria principal é dele; frontend e backend seguem em desenvolvimento. | React · TypeScript · Node.js · Express |
 
 ## Em desenvolvimento
 
+- **Vestra** — ideia de plataforma para pesquisa de mercado e apoio à decisão comercial. Ainda não comecei a implementação; está em fase de planejamento.
 - **Voinich Motors** — aplicação web full-stack desenvolvida em equipe de cinco integrantes, com área do cliente para consulta de veículos e painel administrativo para estoque e cadastros. Implementa autenticação, permissões por perfil, proteção CSRF, consultas preparadas e validação de imagens. Funcionalidades administrativas testadas; revisão final de segurança e melhorias em andamento. [Repositório](https://github.com/lucas287/siteATUALIZADO2.0).
 - [UTRON](https://github.com/lucas287/UTRON) — assistente pessoal para Windows.
 - **NegriClips AI** — conceito de automação para edição e criação de cortes de vídeo.
